@@ -1,6 +1,7 @@
 # lifesync-demo
 </br>
 this is my first Git Repository.
+</br>
 prompt for UI:
 Act as a senior full-stack web developer, UI/UX designer, and
 software architect.
